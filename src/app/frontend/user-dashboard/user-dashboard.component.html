@@ -1,0 +1,60 @@
+<div class="dashboard-container">
+  <div class="dashboard-header">
+    <h2>User Dashboard</h2>
+    <span class="developer-name"><i>Created by - Deepak</i></span>
+  </div>
+  <div class="divider"></div>
+
+  <!-- Search -->
+  <div class="search-wrapper">
+  <span class="search-input">
+    
+    <input
+      pInputText
+      type="text"
+      placeholder="Search by name or email"
+      [(ngModel)]="searchText"
+      (input)="onSearch()"
+    />
+    <i class="pi pi-search"></i>
+  </span>
+</div>
+  <p-progressSpinner *ngIf="loading"></p-progressSpinner>
+
+  <div *ngIf="errorMessage" class="error">
+    {{ errorMessage }}
+  </div>
+
+  <p-table
+    *ngIf="!loading && !errorMessage"
+    [value]="filteredUsers"
+    [paginator]="true"
+    [rows]="5"
+    [loading]="loading"
+    class="p-datatable-gridlines"
+  >
+    <ng-template pTemplate="header">
+      <tr>
+        <th pSortableColumn="name">
+          Name
+          <p-sortIcon field="name"></p-sortIcon>
+        </th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th pSortableColumn="company.name">
+          Company Name
+          <p-sortIcon field="company.name"></p-sortIcon>
+        </th>
+      </tr>
+    </ng-template>
+
+    <ng-template pTemplate="body" let-user>
+      <tr>
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.phone }}</td>
+        <td>{{ user.company?.name }}</td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div>

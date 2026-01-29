@@ -1,0 +1,115 @@
+.dashboard-container {
+  background: #ffffff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.developer-name {
+  font-style: italic;
+  font-size: 11px;
+}
+
+.divider {
+  height: 2px;
+  background: #e0e0e0;
+  margin: 10px 0 20px;
+}
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.search-wrapper {
+  margin-bottom: 15px;
+  border: #1976d2 solid 1px;
+  border-radius: 2rem;
+  width: 30%;
+}
+
+.search-wrapper input {
+  width: 100%;
+}
+
+:host ::ng-deep .p-datatable {
+  border-radius: 6px;
+  border: 1.5px solid #cfcfcf;
+}
+
+:host ::ng-deep .p-datatable thead th {
+  background-color: #f4f6f8;
+  font-weight: 600;
+}
+:host ::ng-deep .p-datatable th,
+:host ::ng-deep .p-datatable td {
+  border: 1.5px solid #cfcfcf;
+}
+:host ::ng-deep .p-datatable thead th {
+  background-color: #f4f6f8;
+  border-bottom: 2px solid #bdbdbd;
+}
+:host ::ng-deep .p-datatable-wrapper {
+  border-bottom: 1.5px solid #cfcfcf;
+}
+:host ::ng-deep .p-paginator {
+  border-top: 1.5px solid #cfcfcf;
+}
+:host ::ng-deep .p-paginator {
+  justify-content: flex-end;
+  padding: 12px 16px;
+}
+:host ::ng-deep .p-paginator .p-paginator-pages .p-paginator-page {
+  margin: 0 3px;
+}
+
+:host ::ng-deep .p-paginator .p-paginator-page {
+  border-radius: 4px;
+}
+
+:host ::ng-deep .p-paginator {
+  background: #fafafa;
+}
+
+
+:host ::ng-deep .p-datatable tbody tr:hover {
+  background-color: #f1f7ff;
+}
+
+.error-text {
+  margin-top: 10px;
+  color: #d32f2f;
+  font-weight: 500;
+}
+.search-wrapper {
+  margin-bottom: 15px;
+}
+
+.search-input {
+  width: 100%;
+}
+
+.search-input input {
+  width: 90%;
+  padding-left: 2.2rem;
+  border-radius: 20px;
+  height: 38px;
+}
+
+:host ::ng-deep .p-inputtext:focus {
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.2);
+  border-color: #1976d2;
+}
+:host ::ng-deep .p-datatable tbody tr:nth-child(odd) {
+  background-color: #f2f8ff;
+}
+
+:host ::ng-deep .p-datatable tbody tr:hover {
+  background-color: #e6f2ff !important;
+}
+
